@@ -6,6 +6,6 @@
     <RootNamespace>autoloadissue</RootNamespace>
   </PropertyGroup>
   <ItemGroup>
-    <PackageReference Include="GodotSharp.SourceGenerators" Version="2.7.0-260201-1801.Release" />
+    <PackageReference Include="GodotSharp.SourceGenerators" Version="2.7.0-260208-1601.Release" />
   </ItemGroup>
 </Project>
